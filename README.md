@@ -2,6 +2,8 @@
 
 デザインとWeb開発をやっています。<img src="assets/shiro1.gif" width="8%" align="right"/>
 
+<br clear="right"/>
+
 ---
 
 <br>
