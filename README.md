@@ -1,6 +1,6 @@
-<img src="assets/header_v5.png" width="88%" alt="Minami Morikawa — Design × Web Development"/><img src="assets/shiro1.gif" width="10%" align="right"/>
+<img src="assets/header_v5.png" width="100%" alt="Minami Morikawa — Design × Web Development"/>
 
-デザインとWeb開発をやっています。
+デザインとWeb開発をやっています。<img src="assets/shiro1.gif" width="8%" align="right"/>
 
 ---
 
