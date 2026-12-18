@@ -43,6 +43,7 @@
 | [宝石16タイプ診断](https://github.com/mori-foy/16type) | 16の問いから宝石タイプを診断 |
 | [AI占い](https://github.com/mori-foy/uranai) | AI占いサイト |
 | [ちょいまち](https://github.com/mori-foy/tyoimachi) | 待ち合わせ中だけGPS位置情報をリアルタイム共有できるWebアプリ |
+| [迷路脱出ゲーム](https://github.com/mori-foy/game_meiro) | ドット絵風の迷路脱出ゲーム。光るボールを避けて制限時間内にゴールを目指そう |
 
 ---
 
